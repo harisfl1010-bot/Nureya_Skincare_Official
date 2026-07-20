@@ -556,7 +556,8 @@ function formatInputNumber(input) {
     }
 
     // 3. Format angka tersebut ke format Indonesia (id-ID) agar otomatis muncul titik
-    input.value = new Intl.NumberFormat('id-ID').format(value);
+    let value = Number(input.value.replace(/\./g, '').replace(/,/g, ''));
+	input.value = new Intl.NumberFormat('id-ID').format(value);
 }
 </script>
                             </div>
